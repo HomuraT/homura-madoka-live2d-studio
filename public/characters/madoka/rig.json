@@ -1,0 +1,1118 @@
+{
+  "schema": 2,
+  "modelName": "鹿目圆 Kaname Madoka · NB3 Ultra-HD Live2D",
+  "version": "2.0.0-nb3-uhd",
+  "headPivot": [
+    432.0,
+    372.0
+  ],
+  "neckPivot": [
+    432.0,
+    418.0
+  ],
+  "eyeLCenter": [
+    482.25,
+    276.06
+  ],
+  "eyeRCenter": [
+    383.06,
+    277.8
+  ],
+  "mouthCenter": [
+    432.0,
+    342.0
+  ],
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair Dome",
+      "nameZh": "樱粉后发底蓬",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432.0,
+        180.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/madoka/parts/back_hair.png",
+      "bounds": {
+        "x": 295.875,
+        "y": 88.875,
+        "w": 272.25,
+        "h": 305.25
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "twintail_R",
+      "name": "Right Fluffy Twin Tail",
+      "nameZh": "右侧蓬松双马尾（二段摆）",
+      "group": "hair",
+      "zIndex": 1,
+      "pivot": [
+        305.0,
+        155.0
+      ],
+      "meshCols": 12,
+      "meshRows": 14,
+      "src": "./characters/madoka/parts/twintail_R.png",
+      "bounds": {
+        "x": 189.75,
+        "y": 129.375,
+        "w": 139.125,
+        "h": 259.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "twintail_L",
+      "name": "Left Fluffy Twin Tail",
+      "nameZh": "左侧蓬松双马尾（二段摆）",
+      "group": "hair",
+      "zIndex": 2,
+      "pivot": [
+        558.0,
+        155.0
+      ],
+      "meshCols": 12,
+      "meshRows": 14,
+      "src": "./characters/madoka/parts/twintail_L.png",
+      "bounds": {
+        "x": 535.5,
+        "y": 129.375,
+        "w": 135.375,
+        "h": 260.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Puff Sleeve & Glove",
+      "nameZh": "右臂、泡泡袖与露指手套",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        322.0,
+        462.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/madoka/parts/arm_R.png",
+      "bounds": {
+        "x": 22.5,
+        "y": 415.5,
+        "w": 329.25,
+        "h": 507.75
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Puff Sleeve & Glove",
+      "nameZh": "左臂、泡泡袖与露指手套",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        542.0,
+        462.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/madoka/parts/arm_L.png",
+      "bounds": {
+        "x": 511.125,
+        "y": 415.5,
+        "w": 330.0,
+        "h": 507.75
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "body_inner",
+      "name": "Corset Bodice, Collar & Stockings",
+      "nameZh": "束腰马甲、蕾丝领、灵魂宝石与长袜",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        432.0,
+        418.0
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/madoka/parts/body_inner.png",
+      "bounds": {
+        "x": 267.75,
+        "y": 286.875,
+        "w": 328.5,
+        "h": 865.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Dynamic Chin Shadow",
+      "nameZh": "动态下颌颈影",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        432.0,
+        380.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/neck_shadow.png",
+      "bounds": {
+        "x": 402.375,
+        "y": 361.875,
+        "w": 59.625,
+        "h": 36.375
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Tiered Petal & Lace Skirt",
+      "nameZh": "多层花瓣蕾丝蓬蓬裙",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        432.0,
+        712.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/madoka/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 133.875,
+        "y": 700.875,
+        "w": 595.5,
+        "h": 331.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "bodice_corset",
+      "name": "Pink Laced Corset & Collar",
+      "nameZh": "粉白束腰马甲与蕾丝领",
+      "group": "body",
+      "zIndex": 8,
+      "pivot": [
+        432.0,
+        560.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/madoka/parts/bodice_corset.png",
+      "bounds": {
+        "x": 309.0,
+        "y": 385.125,
+        "w": 246.375,
+        "h": 378.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "bow_waist_R",
+      "name": "Right Crimson Waist Bow",
+      "nameZh": "右腰绯红蝴蝶结",
+      "group": "accessory",
+      "zIndex": 9,
+      "pivot": [
+        324.0,
+        725.0
+      ],
+      "meshCols": 6,
+      "meshRows": 8,
+      "src": "./characters/madoka/parts/bow_waist_R.png",
+      "bounds": {
+        "x": 243.375,
+        "y": 681.75,
+        "w": 138.0,
+        "h": 128.25
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "bow_waist_L",
+      "name": "Left Crimson Waist Bow",
+      "nameZh": "左腰绯红蝴蝶结",
+      "group": "accessory",
+      "zIndex": 10,
+      "pivot": [
+        540.0,
+        725.0
+      ],
+      "meshCols": 6,
+      "meshRows": 8,
+      "src": "./characters/madoka/parts/bow_waist_L.png",
+      "bounds": {
+        "x": 481.875,
+        "y": 681.0,
+        "w": 139.875,
+        "h": 129.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "ear_R",
+      "name": "Right Ear (2.5D Depth)",
+      "nameZh": "右耳（反视差景深）",
+      "group": "head",
+      "zIndex": 11,
+      "pivot": [
+        328.0,
+        290.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/ear_R.png",
+      "bounds": {
+        "x": 313.875,
+        "y": 266.25,
+        "w": 28.5,
+        "h": 48.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "ear_L",
+      "name": "Left Ear (2.5D Depth)",
+      "nameZh": "左耳（反视差景深）",
+      "group": "head",
+      "zIndex": 12,
+      "pivot": [
+        536.0,
+        290.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/ear_L.png",
+      "bounds": {
+        "x": 522.0,
+        "y": 266.25,
+        "w": 28.5,
+        "h": 48.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "face_base",
+      "name": "Earless Porcelain Face",
+      "nameZh": "无耳脸部底模（四阶贝塞尔）",
+      "group": "head",
+      "zIndex": 13,
+      "pivot": [
+        432.0,
+        372.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/madoka/parts/face_base.png",
+      "bounds": {
+        "x": 321.0,
+        "y": 105.0,
+        "w": 221.25,
+        "h": 277.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "nose",
+      "name": "Nose (+2.5D Parallax)",
+      "nameZh": "鼻尖（高景深视差）",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        432.0,
+        315.0
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/madoka/parts/nose.png",
+      "bounds": {
+        "x": 428.25,
+        "y": 310.5,
+        "w": 7.875,
+        "h": 9.375
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "右眼眼白（蒙版）",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 350.625,
+        "y": 254.25,
+        "w": 56.25,
+        "h": 50.25
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "左眼眼白（蒙版）",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 458.625,
+        "y": 252.75,
+        "w": 57.375,
+        "h": 51.75
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Rose-Pink Iris (Jelly)",
+      "nameZh": "右眼蔷薇宝石虹膜（果冻物理）",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/madoka/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 363.75,
+        "y": 255.375,
+        "w": 38.625,
+        "h": 46.125
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Rose-Pink Iris (Jelly)",
+      "nameZh": "左眼蔷薇宝石虹膜（果冻物理）",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/madoka/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 463.5,
+        "y": 253.875,
+        "w": 38.625,
+        "h": 45.75
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Sub-Sparkle",
+      "nameZh": "右眼次高光",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 430.5,
+        "y": 286.5,
+        "w": 3.375,
+        "h": 3.375
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Sub-Sparkle",
+      "nameZh": "左眼次高光",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 430.5,
+        "y": 286.5,
+        "w": 3.375,
+        "h": 3.375
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Main Highlight",
+      "nameZh": "右眼果冻主高光",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 368.25,
+        "y": 262.875,
+        "w": 13.5,
+        "h": 14.625
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Main Highlight",
+      "nameZh": "左眼果冻主高光",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 467.625,
+        "y": 261.75,
+        "w": 16.125,
+        "h": 15.375
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Sparkle",
+      "nameZh": "右眼魔法星芒",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 351.0,
+        "y": 249.0,
+        "w": 59.25,
+        "h": 74.25
+      },
+      "visible": true,
+      "opacity": 0.0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Sparkle",
+      "nameZh": "左眼魔法星芒",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 455.25,
+        "y": 236.25,
+        "w": 63.0,
+        "h": 79.125
+      },
+      "visible": true,
+      "opacity": 0.0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "右眼下睫毛",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/madoka/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 349.875,
+        "y": 284.25,
+        "w": 55.125,
+        "h": 20.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "左眼下睫毛",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/madoka/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 460.125,
+        "y": 282.75,
+        "w": 60.75,
+        "h": 22.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "右眼上睫毛（路径变形）",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 345.0,
+        "y": 248.625,
+        "w": 62.625,
+        "h": 42.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "左眼上睫毛（路径变形）",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 458.625,
+        "y": 248.625,
+        "w": 61.875,
+        "h": 40.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Double Eyelid",
+      "nameZh": "右眼双眼皮褶皱",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/madoka/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 376.125,
+        "y": 243.75,
+        "w": 27.75,
+        "h": 10.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Double Eyelid",
+      "nameZh": "左眼双眼皮褶皱",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/madoka/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 460.875,
+        "y": 243.75,
+        "w": 28.5,
+        "h": 10.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Happy Closed",
+      "nameZh": "右眼微笑闭眼",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        383.06,
+        277.8
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 342.375,
+        "y": 273.0,
+        "w": 63.375,
+        "h": 26.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Happy Closed",
+      "nameZh": "左眼微笑闭眼",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        482.25,
+        276.06
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 458.25,
+        "y": 273.0,
+        "w": 63.375,
+        "h": 26.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔内壁（蒙版）",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        432.0,
+        342.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/madoka/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 406.125,
+        "y": 328.125,
+        "w": 51.75,
+        "h": 35.25
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "舌头（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        432.0,
+        342.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 409.5,
+        "y": 337.875,
+        "w": 44.625,
+        "h": 24.75
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上排牙齿（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        432.0,
+        342.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/madoka/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 413.25,
+        "y": 329.25,
+        "w": 37.125,
+        "h": 10.125
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lip Outline",
+      "nameZh": "张口唇线（A/I/E）",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        432.0,
+        342.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/madoka/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 405.0,
+        "y": 327.0,
+        "w": 54.0,
+        "h": 37.5
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Rounded Pout O/U",
+      "nameZh": "嘟嘴圆唇（O/U 专用）",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        432.0,
+        342.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/madoka/parts/mouth_pout.png",
+      "bounds": {
+        "x": 414.375,
+        "y": 326.25,
+        "w": 36.375,
+        "h": 37.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Sweet Smile",
+      "nameZh": "闭口甜美微笑",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        432.0,
+        342.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/madoka/parts/mouth_closed.png",
+      "bounds": {
+        "x": 411.75,
+        "y": 334.5,
+        "w": 42.375,
+        "h": 12.75
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow (Path)",
+      "nameZh": "右眉毛（三点曲线）",
+      "group": "face",
+      "zIndex": 39,
+      "pivot": [
+        374.0,
+        225.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/madoka/parts/brow_R.png",
+      "bounds": {
+        "x": 340.875,
+        "y": 213.75,
+        "w": 66.75,
+        "h": 28.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow (Path)",
+      "nameZh": "左眉毛（三点曲线）",
+      "group": "face",
+      "zIndex": 40,
+      "pivot": [
+        488.0,
+        225.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/madoka/parts/brow_L.png",
+      "bounds": {
+        "x": 457.875,
+        "y": 213.75,
+        "w": 66.0,
+        "h": 28.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair Lock",
+      "nameZh": "右侧修脸发（三段摆）",
+      "group": "hair",
+      "zIndex": 41,
+      "pivot": [
+        345.0,
+        165.0
+      ],
+      "meshCols": 10,
+      "meshRows": 12,
+      "src": "./characters/madoka/parts/hair_side_R.png",
+      "bounds": {
+        "x": 269.625,
+        "y": 127.125,
+        "w": 102.75,
+        "h": 267.375
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair Lock",
+      "nameZh": "左侧修脸发（三段摆）",
+      "group": "hair",
+      "zIndex": 42,
+      "pivot": [
+        518.0,
+        165.0
+      ],
+      "meshCols": 10,
+      "meshRows": 12,
+      "src": "./characters/madoka/parts/hair_side_L.png",
+      "bounds": {
+        "x": 491.625,
+        "y": 128.25,
+        "w": 72.375,
+        "h": 266.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Feathery Bangs & Crown",
+      "nameZh": "羽毛刘海与头顶发冠",
+      "group": "hair",
+      "zIndex": 43,
+      "pivot": [
+        432.0,
+        128.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/madoka/parts/hair_bangs.png",
+      "bounds": {
+        "x": 269.625,
+        "y": 90.0,
+        "w": 298.5,
+        "h": 245.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "bow_head_R",
+      "name": "Right Crimson Twin-Tail Bow",
+      "nameZh": "右侧绯红双马尾缎带结",
+      "group": "accessory",
+      "zIndex": 44,
+      "pivot": [
+        312.0,
+        152.0
+      ],
+      "meshCols": 6,
+      "meshRows": 8,
+      "src": "./characters/madoka/parts/bow_head_R.png",
+      "bounds": {
+        "x": 247.875,
+        "y": 87.375,
+        "w": 94.875,
+        "h": 192.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "bow_head_L",
+      "name": "Left Crimson Twin-Tail Bow",
+      "nameZh": "左侧绯红双马尾缎带结",
+      "group": "accessory",
+      "zIndex": 45,
+      "pivot": [
+        552.0,
+        152.0
+      ],
+      "meshCols": 6,
+      "meshRows": 8,
+      "src": "./characters/madoka/parts/bow_head_L.png",
+      "bounds": {
+        "x": 520.125,
+        "y": 87.375,
+        "w": 93.375,
+        "h": 192.375
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "ahoge",
+      "name": "Bouncy Crown Ahoge",
+      "nameZh": "高弹头顶呆毛",
+      "group": "hair",
+      "zIndex": 46,
+      "pivot": [
+        414.0,
+        96.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/madoka/parts/ahoge.png",
+      "bounds": {
+        "x": 382.125,
+        "y": 44.625,
+        "w": 91.125,
+        "h": 64.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "prop_soul_gem",
+      "name": "Pink Soul Gem",
+      "nameZh": "粉色灵魂宝石",
+      "group": "accessory",
+      "zIndex": 47,
+      "pivot": [
+        154.0,
+        460.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/madoka/parts/prop_soul_gem.png",
+      "bounds": {
+        "x": 85.875,
+        "y": 339.375,
+        "w": 135.75,
+        "h": 241.875
+      },
+      "visible": false,
+      "opacity": 1.0
+    },
+    {
+      "id": "prop_kyubey",
+      "name": "Floating Kyubey",
+      "nameZh": "悬浮丘比（QB）",
+      "group": "accessory",
+      "zIndex": 48,
+      "pivot": [
+        712.0,
+        468.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/madoka/parts/prop_kyubey.png",
+      "bounds": {
+        "x": 583.125,
+        "y": 317.25,
+        "w": 263.625,
+        "h": 314.625
+      },
+      "visible": false,
+      "opacity": 1.0
+    }
+  ]
+}

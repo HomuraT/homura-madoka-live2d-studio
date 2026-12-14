@@ -27,7 +27,16 @@ export interface CharacterAvatarConfig {
   badgeStyle: 'icon' | 'portrait';
 }
 
-export type PropAttachAnchor = 'head' | 'head_float' | 'hand_R' | 'hand_L' | 'shoulder_R' | 'shoulder_L';
+export type PropAttachAnchor =
+  | 'head'
+  | 'face'
+  | 'head_float'
+  | 'hand_R'
+  | 'hand_L'
+  | 'pose_arm_R'
+  | 'pose_arm_L'
+  | 'shoulder_R'
+  | 'shoulder_L';
 
 export interface CharacterPropSpec {
   readonly id: string;
@@ -38,6 +47,12 @@ export interface CharacterPropSpec {
     readonly en: string;
   };
   readonly keywords: string;
+  /** Optional part IDs automatically hidden while this prop/pose is active (e.g. hide lowered arm_R during raised pose). */
+  readonly hidesParts?: readonly string[];
+  /** Optional companion prop IDs toggled together when activating/deactivating a composite pose action. */
+  readonly alsoShowsParts?: readonly string[];
+  /** Optional expression/head pose parameter targets smoothly applied while this action is active. */
+  readonly poseParams?: Readonly<Record<string, number>>;
 }
 
 export interface CharacterPack {

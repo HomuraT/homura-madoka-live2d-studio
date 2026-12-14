@@ -58,10 +58,12 @@ const enum PartRole {
   HAIR_BANGS = 44,
   AHOGE = 45,
   PROP_HEAD = 46,
-  PROP_HAND = 47,
-  PROP_FLOAT = 48,
-  FALLBACK_HEAD = 49,
-  FALLBACK_BODY = 50,
+  PROP_FACE = 47,
+  PROP_HAND = 48,
+  PROP_POSE_ARM = 49,
+  PROP_FLOAT = 50,
+  FALLBACK_HEAD = 51,
+  FALLBACK_BODY = 52,
 }
 
 const PARAM_KEYS: readonly ParamId[] = PARAM_DEFINITIONS.map((d) => d.id);
@@ -126,6 +128,8 @@ interface UnifiedRigAnchors {
   hasHeaddressBase: boolean;
   headdressRootX: number;
   headdressRootY: number;
+  eyeLScleraH: number;
+  eyeRScleraH: number;
 }
 
 interface LoadedPart {
@@ -177,7 +181,7 @@ interface CachedRigEntry {
   anchors: UnifiedRigAnchors;
 }
 
-const MAX_RIG_CACHE = 2;
+const MAX_RIG_CACHE = 3;
 
 const VERT_SRC = `#version 300 es
 precision highp float;
@@ -358,8 +362,14 @@ function classifyPartRole(meta: Live2DPartMeta): {
 
   // 0. Declarative interactive props (prop_*)
   if (id.startsWith('prop_')) {
-    if (id.includes('hat') || id.includes('helmet')) {
+    if (id.includes('glasses') || id.includes('face')) {
+      return { role: PartRole.PROP_FACE, sideSign: 0, isExactId: true };
+    }
+    if (id.includes('hat') || id.includes('helmet') || id.includes('ribbon') || id.includes('headband')) {
       return { role: PartRole.PROP_HEAD, sideSign: 0, isExactId: true };
+    }
+    if (id.includes('pose')) {
+      return { role: PartRole.PROP_POSE_ARM, sideSign, isExactId: false };
     }
     if (id.includes('rice') || id.includes('basin') || id.includes('hand')) {
       return { role: PartRole.PROP_HAND, sideSign, isExactId: false };
@@ -615,6 +625,8 @@ function computeUnifiedAnchors(
   const finL = partMap.get('head_fin_L');
   const finR = partMap.get('head_fin_R');
   const headdressBase = partMap.get('maid_headdress_base') ?? partMap.get('maid_headdress');
+  const scleraL = partMap.get('eye_L_sclera');
+  const scleraR = partMap.get('eye_R_sclera');
 
   return {
     headBase0X,
@@ -662,6 +674,8 @@ function computeUnifiedAnchors(
     hasHeaddressBase: Boolean(headdressBase),
     headdressRootX: headdressBase ? headdressBase.rootX : 0,
     headdressRootY: headdressBase ? headdressBase.rootY : 0,
+    eyeLScleraH: scleraL ? Math.max(12, scleraL.meta.bounds.h) : 28,
+    eyeRScleraH: scleraR ? Math.max(12, scleraR.meta.bounds.h) : 28,
   };
 }
 
@@ -923,7 +937,11 @@ export class Live2DWebGLRenderer {
     this.browParts = entry.browParts;
     this.anchors = entry.anchors;
     this.hasVisibleAnimatedProp = entry.parts.some(
-      (p) => p.meta.visible && (p.role === PartRole.PROP_FLOAT || p.role === PartRole.PROP_HAND)
+      (p) =>
+        p.meta.visible &&
+        (p.role === PartRole.PROP_FLOAT ||
+          p.role === PartRole.PROP_HAND ||
+          p.role === PartRole.PROP_POSE_ARM)
     );
     this.lastParamsValid = false;
     this.resetGlStateCache();
@@ -1177,7 +1195,12 @@ export class Live2DWebGLRenderer {
           p.needsDeform = true;
         }
       }
-      if (p.meta.visible && (p.role === PartRole.PROP_FLOAT || p.role === PartRole.PROP_HAND)) {
+      if (
+        p.meta.visible &&
+        (p.role === PartRole.PROP_FLOAT ||
+          p.role === PartRole.PROP_HAND ||
+          p.role === PartRole.PROP_POSE_ARM)
+      ) {
         anyAnimProp = true;
       }
     }
@@ -1482,7 +1505,9 @@ export class Live2DWebGLRenderer {
       const closeFade = eyeOpenVal < 0.16 ? Math.max(0, (eyeOpenVal - 0.04) / 0.12) : 1;
       opacity = starryBase * starry * Math.max(0, 1 - eyeClosedF * 1.2) * closeFade;
     } else if (role === PartRole.EYE_CREASE) {
-      opacity *= Math.max(0.28, 1 - eyeClosedF * 0.7);
+      const eyeOpenVal = isLeftPart ? openL : openR;
+      const closeFade = eyeOpenVal < 0.22 ? Math.max(0, (eyeOpenVal - 0.06) / 0.16) : 1;
+      opacity *= Math.max(0, 1 - eyeClosedF * 1.15) * closeFade;
     }
 
     if (role === PartRole.MOUTH_CLOSED) {
@@ -1580,6 +1605,7 @@ export class Live2DWebGLRenderer {
 
     const hdRootX = !part.isBowHead && anchors.hasHeaddressBase ? anchors.headdressRootX : rootX;
     const hdRootY = !part.isBowHead && anchors.hasHeaddressBase ? anchors.headdressRootY : rootY;
+    const eyeScleraH = isLeftPart ? anchors.eyeLScleraH : anchors.eyeRScleraH;
 
     for (let i = 0; i < base.length; i += 2) {
       const bx0 = base[i];
@@ -1940,7 +1966,8 @@ export class Live2DWebGLRenderer {
         case PartRole.EYE_SCLERA: {
           const open = isLeftPart ? openL : openR;
           const smile = isLeftPart ? smileL : smileR;
-          const eyeCy = b.y + b.h * 0.58;
+          // Realistic anime blink: upper lid travels ~80% downward, lower lid rises ~20% upward
+          const eyeCy = b.y + b.h * 0.80;
           const lidScaleY = 0.05 + Math.max(0.04, open) * 0.95;
           y = eyeCy + (y - eyeCy) * lidScaleY;
           if (smile > 0.01 && v > 0.50) {
@@ -2015,10 +2042,11 @@ export class Live2DWebGLRenderer {
         case PartRole.EYE_LASHES_UPPER: {
           const open = isLeftPart ? openL : openR;
           const smile = isLeftPart ? smileL : smileR;
-          const closeAmt = Math.max(0, 1 - open);
+          const lidScaleY = 0.05 + Math.max(0.04, Math.min(1, open)) * 0.95;
+          const closeSpan = 1 - lidScaleY;
           const wideAmt = Math.max(0, open - 1);
-          const dropCurve = evalBezierPath1D(u, 0.55, 1.12, 1.12, 0.55);
-          y += closeAmt * 18.0 * dropCurve - wideAmt * 4.5 * dropCurve;
+          const dropCurve = evalBezierPath1D(u, 0.76, 1.04, 1.04, 0.76);
+          y += closeSpan * eyeScleraH * 0.78 * dropCurve - wideAmt * 4.5 * dropCurve;
           if (smile > 0.01) {
             const smileArc = evalBezierPath1D(u, 0.15, -0.45, -0.45, 0.15);
             y += smile * 3.2 * smileArc;
@@ -2034,9 +2062,12 @@ export class Live2DWebGLRenderer {
           break;
         }
         case PartRole.EYE_LASHES_LOWER: {
+          const open = isLeftPart ? openL : openR;
           const smile = isLeftPart ? smileL : smileR;
+          const lidScaleY = 0.05 + Math.max(0.04, open) * 0.95;
+          const lowerLift = (1 - lidScaleY) * eyeScleraH * 0.20;
           const arch = evalBezierPath1D(u, 0.1, 1.0, 1.0, 0.1);
-          y -= smile * 4.2 * arch;
+          y -= lowerLift + smile * 4.2 * arch;
           const sideSign = isLeftPart ? 1 : -1;
           x = boxCx + (x - boxCx) * (1 - Math.max(0, -ax * sideSign) * 0.10);
           this.applyHeadTransformInPlace(x, y, 0.72, 0.68, 0.05);
@@ -2047,10 +2078,11 @@ export class Live2DWebGLRenderer {
         case PartRole.EYE_CREASE: {
           const open = isLeftPart ? openL : openR;
           const smile = isLeftPart ? smileL : smileR;
-          const closeAmt = Math.max(0, 1 - open);
+          const lidScaleY = 0.05 + Math.max(0.04, Math.min(1, open)) * 0.95;
+          const closeSpan = 1 - lidScaleY;
           const wideAmt = Math.max(0, open - 1);
           const curve = evalBezierPath1D(u, 0.5, 1.08, 1.08, 0.5);
-          y += closeAmt * 11.0 * curve - wideAmt * 5.0 * curve - smile * 1.8 * curve;
+          y += closeSpan * eyeScleraH * 0.56 * curve - wideAmt * 5.0 * curve - smile * 1.8 * curve;
           const sideSign = isLeftPart ? 1 : -1;
           x = boxCx + (x - boxCx) * (1 - Math.max(0, -ax * sideSign) * 0.10);
           this.applyHeadTransformInPlace(x, y, 0.74, 0.70, 0.05);
@@ -2195,12 +2227,39 @@ export class Live2DWebGLRenderer {
           break;
         }
         case PartRole.PROP_HEAD: {
-          // Head-mounted props (e.g. defensive-coding iron basin helmet) follow head tilt & bounce cleanly
-          y -= p.ParamCatEarBounce * 5.2;
-          this.rotate2DInPlace(x, y, rootX, rootY, p.ParamAhoge * 0.045);
-          this.applyHeadTransformInPlace(this.tmpX, this.tmpY, 0.92, 0.94, 0.06);
+          // Head-mounted props (e.g. ribbon headband, helmet) follow head tilt & bounce cleanly
+          y -= p.ParamCatEarBounce * 2.2;
+          this.rotate2DInPlace(x, y, rootX, rootY, p.ParamAhoge * 0.025);
+          this.applyHeadTransformInPlace(this.tmpX, this.tmpY, 0.72, 0.70, 0.055);
           x = this.tmpX;
           y = this.tmpY;
+          break;
+        }
+        case PartRole.PROP_FACE: {
+          // Face-mounted eyewear/accessories stay locked onto the eyes & nose bridge at every head angle
+          this.applyHeadTransformInPlace(x, y, 0.79, 0.73, 0.05);
+          x = this.tmpX;
+          y = this.tmpY;
+          break;
+        }
+        case PartRole.PROP_POSE_ARM: {
+          // Raised gesture arm (e.g. playful index-finger-to-chin pose): pivots from shoulder with subtle breathing
+          // and smoothly blends head tilt near the raised fingertip (top of bounds, v -> 0) so finger tracks chin!
+          const handWeight = Math.pow(Math.max(0, 1 - v), 1.45);
+          const breathLift = -(breath - 0.5) * 4.5 * handWeight;
+          const microSway = Math.sin(timeSec * 2.1 + part.hashPhase * 2.5) * 1.8 * handWeight;
+          const armSwing = (rootX < this.fHeadBase0X ? p.ParamArmR : p.ParamArmL) * 0.08;
+          this.rotate2DInPlace(x, y, rootX, rootY, armSwing);
+          const bx1 = this.tmpX + microSway;
+          const by1 = this.tmpY + breathLift;
+          this.evalBodyPointInPlace(bx1, by1, 1.0, true);
+          const bodyX = this.tmpX;
+          const bodyY = this.tmpY;
+          // Blend gentle head-follow at raised fingertip so finger stays gracefully aligned with chin/lips
+          this.applyHeadTransformInPlace(bx1, by1, 0.52, 0.48, 0.04);
+          const blendH = 0.55 * handWeight;
+          x = bodyX * (1 - blendH) + this.tmpX * blendH;
+          y = bodyY * (1 - blendH) + this.tmpY * blendH;
           break;
         }
         case PartRole.PROP_HAND: {

@@ -258,8 +258,10 @@ export const MobileStudioChrome: React.FC<MobileStudioChromeProps> = React.memo(
         className="fixed left-2.5 right-2.5 z-30 h-12 px-2.5 rounded-[16px] hig-material flex items-center justify-between gap-1.5"
         style={{ top: 'max(8px, env(safe-area-inset-top))' }}
       >
-        <div className="flex items-center gap-1.5 min-w-0">
-          <BrandLinkWithGuide compact />
+        <div className="flex items-center gap-1.5 min-w-0 overflow-x-auto">
+          <div className="hidden sm:flex items-center">
+            <BrandLinkWithGuide compact />
+          </div>
           <CharacterSwitcher
             activeCharacterId={activeCharacterId}
             onSelectCharacter={onSelectCharacter}
@@ -330,7 +332,7 @@ export const MobileStudioChrome: React.FC<MobileStudioChromeProps> = React.memo(
             rel="noopener noreferrer"
             aria-label={t.githubTooltip}
             title={t.githubTooltip}
-            className="md3-interactive w-8.5 h-8.5 rounded-full flex items-center justify-center cursor-pointer"
+            className="hidden sm:flex md3-interactive w-8.5 h-8.5 rounded-full items-center justify-center cursor-pointer"
             style={{
               background: 'var(--md-sys-color-surface-container)',
               color: 'var(--md-sys-color-on-surface)',
@@ -345,7 +347,7 @@ export const MobileStudioChrome: React.FC<MobileStudioChromeProps> = React.memo(
             rel="noopener noreferrer"
             aria-label={t.biliTooltip}
             title={t.biliTooltip}
-            className="md3-interactive w-8.5 h-8.5 rounded-full flex items-center justify-center cursor-pointer"
+            className="hidden sm:flex md3-interactive w-8.5 h-8.5 rounded-full items-center justify-center cursor-pointer"
             style={{
               background: 'var(--md-sys-color-surface-container)',
               color: 'var(--md-sys-color-on-surface)',
@@ -360,7 +362,7 @@ export const MobileStudioChrome: React.FC<MobileStudioChromeProps> = React.memo(
             rel="noopener noreferrer"
             aria-label={t.xPostTooltip}
             title={t.xPostTooltip}
-            className="md3-interactive w-8.5 h-8.5 rounded-full flex items-center justify-center cursor-pointer"
+            className="hidden sm:flex md3-interactive w-8.5 h-8.5 rounded-full items-center justify-center cursor-pointer"
             style={{
               background: 'var(--md-sys-color-surface-container)',
               color: 'var(--md-sys-color-on-surface)',

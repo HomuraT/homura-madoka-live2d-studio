@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "langcore",
-  "order": 0,
+  "order": 2,
   "accent": "#2E7EF7",
   "assetBase": "./model",
   "rig": "rig.json",

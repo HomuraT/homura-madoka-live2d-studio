@@ -38,12 +38,34 @@ function parseCopy(raw: unknown, field: string): CharacterPackCopy {
 
 const VALID_PROP_ANCHORS = new Set<PropAttachAnchor>([
   'head',
+  'face',
   'head_float',
   'hand_R',
   'hand_L',
+  'pose_arm_R',
+  'pose_arm_L',
   'shoulder_R',
   'shoulder_L',
 ]);
+
+function asOptionalStringList(value: unknown): readonly string[] | undefined {
+  if (!Array.isArray(value)) return undefined;
+  const list = value.filter((item): item is string => typeof item === 'string' && item.trim().length > 0);
+  return list.length > 0 ? list : undefined;
+}
+
+function asOptionalNumberRecord(value: unknown): Readonly<Record<string, number>> | undefined {
+  if (!isRecord(value)) return undefined;
+  const out: Record<string, number> = {};
+  let count = 0;
+  for (const [k, v] of Object.entries(value)) {
+    if (typeof v === 'number' && Number.isFinite(v)) {
+      out[k] = v;
+      count += 1;
+    }
+  }
+  return count > 0 ? out : undefined;
+}
 
 function parsePropSpec(raw: unknown, field: string): CharacterPropSpec {
   if (!isRecord(raw)) throw new Error(`Invalid prop spec "${field}"`);
@@ -64,7 +86,19 @@ function parsePropSpec(raw: unknown, field: string): CharacterPropSpec {
     }
   }
   const keywords = typeof raw.keywords === 'string' ? raw.keywords : id;
-  return { id, icon, attach: attachRaw, label, keywords };
+  const hidesParts = asOptionalStringList(raw.hidesParts);
+  const alsoShowsParts = asOptionalStringList(raw.alsoShowsParts);
+  const poseParams = asOptionalNumberRecord(raw.poseParams);
+  return {
+    id,
+    icon,
+    attach: attachRaw,
+    label,
+    keywords,
+    ...(hidesParts ? { hidesParts } : {}),
+    ...(alsoShowsParts ? { alsoShowsParts } : {}),
+    ...(poseParams ? { poseParams } : {}),
+  };
 }
 
 function parseCharacterPack(raw: unknown, sourcePath: string): CharacterPack {

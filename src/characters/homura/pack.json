@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "homura",
+  "order": 0,
+  "accent": "#7C3AED",
+  "assetBase": "./characters/homura",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.14,
+      "offsetY": 8
+    }
+  },
+  "props": [
+    {
+      "id": "prop_pose_shh",
+      "icon": "🤫",
+      "attach": "pose_arm_R",
+      "hidesParts": ["arm_R"],
+      "alsoShowsParts": ["prop_glasses_red", "prop_ribbon_red"],
+      "poseParams": {
+        "ParamAngleX": -7,
+        "ParamAngleY": 4,
+        "ParamAngleZ": 9,
+        "ParamEyeROpen": 0.0,
+        "ParamEyeRSmile": 0.92,
+        "ParamEyeLOpen": 0.84,
+        "ParamEyeLSmile": 0.28,
+        "ParamEyeBallX": -0.22,
+        "ParamEyeBallY": -0.05,
+        "ParamMouthOpenY": 0.44,
+        "ParamMouthForm": 0.78,
+        "ParamCheek": 0.82
+      },
+      "label": {
+        "zh-CN": "嘘·俏皮指唇",
+        "zh-TW": "噓·俏皮指唇",
+        "en": "Shh Wink Pose",
+        "ja": "しーっ・ウィンク",
+        "ko": "쉿·윙크 포즈"
+      },
+      "keywords": "嘘 保密 指唇 眨眼 俏皮 眼镜 红丝带 动作 shh wink pose homura glasses ribbon"
+    },
+    {
+      "id": "prop_glasses_red",
+      "icon": "👓",
+      "attach": "face",
+      "label": {
+        "zh-CN": "红框眼镜",
+        "zh-TW": "紅框眼鏡",
+        "en": "Crimson Glasses",
+        "ja": "赤縁メガネ",
+        "ko": "빨간 테 안경"
+      },
+      "keywords": "眼镜 红框 下框眼镜 焰 晓美焰 glasses red crimson under-rim homura"
+    },
+    {
+      "id": "prop_ribbon_red",
+      "icon": "🎀",
+      "attach": "head",
+      "hidesParts": ["headdress_headband"],
+      "label": {
+        "zh-CN": "红丝带发箍",
+        "zh-TW": "紅絲帶髮箍",
+        "en": "Crimson Ribbon",
+        "ja": "赤いリボン",
+        "ko": "빨간 리본"
+      },
+      "keywords": "红丝带 蝴蝶结 发箍 小圆丝带 ribbon red headband bow homura madoka"
+    },
+    {
+      "id": "prop_hand_shield",
+      "icon": "🛡️",
+      "attach": "hand_L",
+      "label": {
+        "zh-CN": "时间之盾",
+        "zh-TW": "時間之盾",
+        "en": "Time Shield",
+        "ja": "時間操作の盾",
+        "ko": "시간의 방패"
+      },
+      "keywords": "时间之盾 时停 盾牌 齿轮 晓美焰 shield clockwork time homura"
+    },
+    {
+      "id": "prop_soul_gem",
+      "icon": "💜",
+      "attach": "shoulder_R",
+      "label": {
+        "zh-CN": "紫色灵魂宝石",
+        "zh-TW": "紫色靈魂寶石",
+        "en": "Purple Soul Gem",
+        "ja": "紫のソウルジェム",
+        "ko": "보라 소울 젬"
+      },
+      "keywords": "灵魂宝石 紫水晶 魔法少女 soul gem purple amethyst magic"
+    }
+  ],
+  "license": "Fan-Art Non-Commercial Showcase",
+  "i18n": {
+    "zh-CN": {
+      "name": "晓美焰",
+      "studioTitle": "晓美焰 Studio",
+      "tagline": "魔法少女黑长直 · 48 层 NB3 旗舰拆件（含嘘动作/红眼镜/红丝带）",
+      "featureHint": "紫晶果冻眼、三段黑长直摆锤、可切换「嘘·俏皮指唇」动作、红框眼镜、红丝带与时间之盾",
+      "keywords": "晓美焰 换晓美焰 homura akemi 魔法少女 黑长直 时间之盾 灵魂宝石 嘘动作 红眼镜 红丝带 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "曉美焰",
+      "studioTitle": "曉美焰 Studio",
+      "tagline": "魔法少女黑長直 · 48 層 NB3 旗艦拆件（含噓動作/紅眼鏡/紅絲帶）",
+      "featureHint": "紫晶果凍眼、三段黑長直擺錘、可切換「噓·俏皮指唇」動作、紅框眼鏡、紅絲帶與時間之盾",
+      "keywords": "曉美焰 換曉美焰 homura akemi 魔法少女 黑長直 時間之盾 靈魂寶石 噓動作 紅眼鏡 紅絲帶 換角色 switch character"
+    },
+    "en": {
+      "name": "Homura",
+      "studioTitle": "Homura Studio",
+      "tagline": "Magical Girl · 48-Part NB3 Flagship Rig (Shh Pose, Glasses & Ribbon)",
+      "featureHint": "Amethyst jelly eyes, 3-step hair physics, Shh Wink pose, crimson glasses, ribbon & Time Shield",
+      "keywords": "homura akemi magical girl black hair time shield soul gem shh wink glasses ribbon switch character"
+    },
+    "ja": {
+      "name": "暁美ほむら",
+      "studioTitle": "暁美ほむら Studio",
+      "tagline": "魔法少女 · 48パーツ NB3 精細リグ（しーっポーズ＆メガネ＆リボン）",
+      "featureHint": "紫晶ゼリーアイ、黒髪ロング物理、しーっウィンク動作、赤縁メガネ、赤いリボン＆時間操作の盾",
+      "keywords": "暁美ほむら ほむら homura 魔法少女 盾 ソウルジェム メガネ リボン ウィンク キャラ切替"
+    },
+    "ko": {
+      "name": "아케미 호무라",
+      "studioTitle": "아케미 호무라 Studio",
+      "tagline": "마법소녀 · 48파츠 NB3 플래그십 리그 (쉿 포즈·안경·리본)",
+      "featureHint": "자수정 젤리 아이, 긴 흑발 3단 물리, 쉿 윙크 포즈, 빨간 안경, 빨간 리본 및 시간의 방패",
+      "keywords": "아케미 호무라 호무라 homura 마법소녀 방패 소울젬 안경 리본 윙크 캐릭터 전환"
+    }
+  }
+}

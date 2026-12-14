@@ -1,5 +1,28 @@
 <div align="center">
 
+# Homura & Madoka Live2D Studio (Ultra-HD WebGL2)
+
+**晓美焰（48 层 2.67× 超清拆件 · 嘘指唇动作 / 红框眼镜 / 红丝带 / 时间之盾）& 鹿目圆（49 层超清拆件）· 基于 [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio)（AGPL-3.0）扩展**
+
+<p>
+  <a href="https://homurat.github.io/homura-madoka-live2d-studio/"><img src="https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo on GitHub Pages" /></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0-10b981?style=for-the-badge" alt="AGPL-3.0 License" /></a>
+</p>
+
+</div>
+
+- **Online Demo (GitHub Pages)**: https://homurat.github.io/homura-madoka-live2d-studio/
+- **Added Character Packs (2304×3072 Ultra-HD NB3 Rigs)**:
+  - **晓美焰 (Akemi Homura, 48 parts)**: Playful **Shh Wink Pose (`🤫 嘘·俏皮指唇`)**, toggleable **Crimson Under-Rim Glasses (`👓 红框眼镜`)**, **Crimson Satin Ribbon Headband (`🎀 红丝带发箍`)**, **Time Shield (`🛡️ 时间之盾`)**, and **Purple Soul Gem (`💜 紫色灵魂宝石`)**.
+  - **鹿目圆 (Kaname Madoka, 49 parts)**: Twin-tail physics, layered rose-petal skirt, **Kyubey (`🐱 丘比`)**, and **Pink Soul Gem (`💖 粉色灵魂宝石`)**.
+  - **语核酱 (LangCore, 47 parts)**: Original upstream character pack preserved intact.
+- **Engine Enhancements**: Declarative `hidesParts` / `alsoShowsParts` / `poseParams` prop actions, face/head/pose-arm 2.5D parallax rigs (`PROP_FACE`, `PROP_HEAD`, `PROP_POSE_ARM`), synchronized upper/lower eyelid blink geometry.
+- **Upstream Credit**: Forked/extended from [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) under `AGPL-3.0-only`.
+
+---
+
+<div align="center">
+
 <p>
   <strong>English</strong> ·
   <a href="./docs/README.zh-CN.md">简体中文</a> ·

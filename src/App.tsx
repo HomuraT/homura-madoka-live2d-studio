@@ -1194,17 +1194,58 @@ export function App() {
       const curVisible = !!partStatesRef.current[propId]?.visible;
       const nextVisible = !curVisible;
       pushHistory(label);
-      setPartStates((prev) => ({
-        ...prev,
-        [propId]: { ...(prev[propId] ?? { visible: false, opacity: 1 }), visible: nextVisible },
-      }));
-      pushSharedControl({ partVisibility: { [propId]: nextVisible } });
+
+      const visPatch: Record<string, boolean> = { [propId]: nextVisible };
+      if (prop?.alsoShowsParts) {
+        for (const extraId of prop.alsoShowsParts) {
+          visPatch[extraId] = nextVisible;
+        }
+      }
+
+      setPartStates((prev) => {
+        const next = { ...prev };
+        for (const [id, vis] of Object.entries(visPatch)) {
+          next[id] = { ...(next[id] ?? { visible: false, opacity: 1 }), visible: vis };
+        }
+        // Recompute mutually hidden base parts across all currently active character props
+        const controlledHidden = new Set<string>();
+        const activeHidden = new Set<string>();
+        for (const spec of activePack.props) {
+          if (!spec.hidesParts) continue;
+          const isOn = !!next[spec.id]?.visible;
+          for (const hid of spec.hidesParts) {
+            controlledHidden.add(hid);
+            if (isOn) activeHidden.add(hid);
+          }
+        }
+        for (const hid of controlledHidden) {
+          const vis = !activeHidden.has(hid);
+          next[hid] = { ...(next[hid] ?? { visible: true, opacity: 1 }), visible: vis };
+          visPatch[hid] = vis;
+        }
+        return next;
+      });
+
+      if (prop?.poseParams) {
+        const neutral = EXPRESSION_PRESETS[0]?.params ?? {};
+        const nextExpr = nextVisible ? { ...neutral, ...prop.poseParams } : { ...neutral };
+        targetExprRef.current = nextExpr;
+        setActiveExpressionId(nextVisible ? propId : 'neutral');
+        setActiveVowelId(null);
+        if (petOpenRef.current) {
+          for (const [k, v] of Object.entries(nextExpr)) {
+            if (typeof v === 'number') manualParamsRef.current[k as ParamId] = v;
+          }
+        }
+      }
+
+      pushSharedControl({ partVisibility: visPatch });
       showToast(
         `${nextVisible ? extras.toastPropEnabled : extras.toastPropDisabled}: ${prop ? `${prop.icon} ` : ''}${label}`,
         { canUndo: true }
       );
     },
-    [activePack.props, extras.toastPropDisabled, extras.toastPropEnabled, locale, pushHistory, pushSharedControl, showToast]
+    [activePack.props, extras.toastPropDisabled, extras.toastPropEnabled, locale, manualParamsRef, pushHistory, pushSharedControl, showToast]
   );
 
   const handleToggleAllProps = useCallback(
@@ -1214,12 +1255,26 @@ export function App() {
       const visPatch: Record<string, boolean> = {};
       setPartStates((prev) => {
         const next = { ...prev };
+        const controlledHidden = new Set<string>();
         for (const prop of activePack.props) {
           next[prop.id] = { ...(next[prop.id] ?? { visible: false, opacity: 1 }), visible };
           visPatch[prop.id] = visible;
+          if (prop.hidesParts) {
+            for (const hid of prop.hidesParts) controlledHidden.add(hid);
+          }
+        }
+        for (const hid of controlledHidden) {
+          const hidVis = !visible;
+          next[hid] = { ...(next[hid] ?? { visible: true, opacity: 1 }), visible: hidVis };
+          visPatch[hid] = hidVis;
         }
         return next;
       });
+      if (!visible) {
+        const neutral = EXPRESSION_PRESETS[0]?.params ?? {};
+        targetExprRef.current = { ...neutral };
+        setActiveExpressionId('neutral');
+      }
       pushSharedControl({ partVisibility: visPatch });
       showToast(visible ? extras.toastPropsAllOn : extras.toastPropsAllOff, { canUndo: true });
     },

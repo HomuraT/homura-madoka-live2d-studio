@@ -43,7 +43,7 @@ export const CharacterSwitcher: React.FC<CharacterSwitcherProps> = React.memo(
               }}
               title={copy.tagline}
               className={`md3-interactive relative flex items-center rounded-full font-medium cursor-pointer whitespace-nowrap ${
-                compact ? 'h-7 px-2.5 gap-1 text-[11px]' : 'h-7.5 px-2.5 gap-1.5 text-[11.5px]'
+                compact ? 'h-7 px-2 gap-1 text-[11px]' : 'h-7.5 px-2.5 gap-1.5 text-[11.5px]'
               }`}
               style={{
                 background: active ? 'var(--md-sys-color-surface-container-lowest)' : 'transparent',

@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "id": "madoka",
+  "order": 1,
+  "accent": "#EC4899",
+  "assetBase": "./characters/madoka",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.11,
+      "offsetY": 7
+    }
+  },
+  "props": [
+    {
+      "id": "prop_soul_gem",
+      "icon": "🩷",
+      "attach": "shoulder_R",
+      "label": {
+        "zh-CN": "粉色灵魂宝石",
+        "zh-TW": "粉色靈魂寶石",
+        "en": "Pink Soul Gem",
+        "ja": "ピンクのソウルジェム",
+        "ko": "핑크 소울 젬"
+      },
+      "keywords": "灵魂宝石 粉色宝石 魔法少女 小圆 soul gem pink madoka magic"
+    },
+    {
+      "id": "prop_kyubey",
+      "icon": "🐾",
+      "attach": "shoulder_L",
+      "label": {
+        "zh-CN": "悬浮丘比",
+        "zh-TW": "懸浮丘比",
+        "en": "Kyubey",
+        "ja": "キュゥべえ",
+        "ko": "큐베"
+      },
+      "keywords": "丘比 QB 孵化者 契约 kyubey incubator madoka"
+    }
+  ],
+  "license": "Fan-Art Non-Commercial Showcase",
+  "i18n": {
+    "zh-CN": {
+      "name": "鹿目圆",
+      "studioTitle": "鹿目圆 Studio",
+      "tagline": "魔法少女樱粉双马尾 · 49 层 NB3 旗舰拆件（含丘比与灵魂宝石）",
+      "featureHint": "蔷薇宝石果冻眼、独立双马尾物理、高弹呆毛与可切换粉色灵魂宝石 / 丘比",
+      "keywords": "鹿目圆 小圆 换小圆 madoka kaname 魔法少女 双马尾 丘比 灵魂宝石 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "鹿目圓",
+      "studioTitle": "鹿目圓 Studio",
+      "tagline": "魔法少女櫻粉雙馬尾 · 49 層 NB3 旗艦拆件（含丘比與靈魂寶石）",
+      "featureHint": "薔薇寶石果凍眼、獨立雙馬尾物理、高彈呆毛與可切換粉色靈魂寶石 / 丘比",
+      "keywords": "鹿目圓 小圓 換小圓 madoka kaname 魔法少女 雙馬尾 丘比 靈魂寶石 換角色 switch character"
+    },
+    "en": {
+      "name": "Madoka",
+      "studioTitle": "Madoka Studio",
+      "tagline": "Magical Girl · 49-Part NB3 Flagship Rig (Soul Gem & Kyubey)",
+      "featureHint": "Rose-jewel jelly eyes, bouncy twin tails, ahoge & Pink Soul Gem / Kyubey props",
+      "keywords": "madoka kaname magical girl twin tails pink hair kyubey soul gem switch character"
+    },
+    "ja": {
+      "name": "鹿目まどか",
+      "studioTitle": "鹿目まどか Studio",
+      "tagline": "魔法少女 · 49パーツ NB3 精細リグ（ソウルジェム＆キュゥべえ）",
+      "featureHint": "ローズ宝石ゼリーアイ、ツインテール物理、アホ毛＆キュゥべえ小物",
+      "keywords": "鹿目まどか まどか madoka 魔法少女 ツインテール キュゥべえ キャラ切替"
+    },
+    "ko": {
+      "name": "카나메 마도카",
+      "studioTitle": "카나메 마도카 Studio",
+      "tagline": "마법소녀 · 49파츠 NB3 플래그십 리그 (소울 젬 & 큐베)",
+      "featureHint": "로즈 보석 젤리 아이, 트윈테일 물리, 바보털 및 소울 젬 / 큐베 소품",
+      "keywords": "카나메 마도카 마도카 madoka 마법소녀 트윈테일 큐베 캐릭터 전환"
+    }
+  }
+}

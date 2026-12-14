@@ -1,0 +1,1096 @@
+{
+  "schema": 2,
+  "modelName": "晓美焰 Akemi Homura · NB3 Ultra-HD Live2D",
+  "version": "2.0.0-nb3-uhd",
+  "headPivot": [
+    432.0,
+    366.0
+  ],
+  "neckPivot": [
+    432.0,
+    412.0
+  ],
+  "eyeLCenter": [
+    485.44,
+    271.38
+  ],
+  "eyeRCenter": [
+    379.31,
+    271.38
+  ],
+  "mouthCenter": [
+    432.0,
+    336.0
+  ],
+  "canvasWidth": 864,
+  "canvasHeight": 1152,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair (Waist-Length)",
+      "nameZh": "黑长直后发（三段摆锤）",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        432.0,
+        185.0
+      ],
+      "meshCols": 16,
+      "meshRows": 16,
+      "src": "./characters/homura/parts/back_hair.png",
+      "bounds": {
+        "x": 85.5,
+        "y": 61.125,
+        "w": 693.0,
+        "h": 823.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "arm_R",
+      "name": "Right Arm & Bolero Sleeve",
+      "nameZh": "右臂与白色短袖",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        315.0,
+        455.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/homura/parts/arm_R.png",
+      "bounds": {
+        "x": 30.75,
+        "y": 418.5,
+        "w": 301.5,
+        "h": 579.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "arm_L",
+      "name": "Left Arm & Bolero Sleeve",
+      "nameZh": "左臂与白色短袖",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        549.0,
+        455.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/homura/parts/arm_L.png",
+      "bounds": {
+        "x": 531.75,
+        "y": 418.5,
+        "w": 301.5,
+        "h": 579.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "body_inner",
+      "name": "Inner Body, Neck & Argyle Tights",
+      "nameZh": "内搭躯干、延伸颈部与菱格长袜",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        432.0,
+        412.0
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/homura/parts/body_inner.png",
+      "bounds": {
+        "x": 258.75,
+        "y": 326.625,
+        "w": 344.25,
+        "h": 825.375
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "neck_shadow",
+      "name": "Dynamic Chin Shadow",
+      "nameZh": "动态下颌颈影",
+      "group": "body",
+      "zIndex": 4,
+      "pivot": [
+        432.0,
+        376.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/neck_shadow.png",
+      "bounds": {
+        "x": 403.875,
+        "y": 358.125,
+        "w": 56.625,
+        "h": 36.375
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "skirt_pleated",
+      "name": "Pleated Diamond Skirt",
+      "nameZh": "菱格百褶魔法裙摆",
+      "group": "body",
+      "zIndex": 5,
+      "pivot": [
+        432.0,
+        720.0
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/homura/parts/skirt_pleated.png",
+      "bounds": {
+        "x": 185.25,
+        "y": 718.125,
+        "w": 493.5,
+        "h": 333.75
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "bodice_waist",
+      "name": "Pointed Charcoal Waistcoat",
+      "nameZh": "黑底白边马甲下摆",
+      "group": "body",
+      "zIndex": 6,
+      "pivot": [
+        432.0,
+        620.0
+      ],
+      "meshCols": 12,
+      "meshRows": 14,
+      "src": "./characters/homura/parts/bodice_waist.png",
+      "bounds": {
+        "x": 290.25,
+        "y": 407.25,
+        "w": 285.75,
+        "h": 435.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "jacket_torso",
+      "name": "White Bolero & Lavender Collar",
+      "nameZh": "白色短外套与淡紫水手领",
+      "group": "body",
+      "zIndex": 7,
+      "pivot": [
+        432.0,
+        430.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/homura/parts/jacket_torso.png",
+      "bounds": {
+        "x": 268.5,
+        "y": 396.375,
+        "w": 324.75,
+        "h": 286.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "waist_ribbon",
+      "name": "Violet Satin Bow & Diamond Brooch",
+      "nameZh": "深紫缎带领结与紫晶菱形胸针",
+      "group": "accessory",
+      "zIndex": 8,
+      "pivot": [
+        432.0,
+        442.0
+      ],
+      "meshCols": 8,
+      "meshRows": 12,
+      "src": "./characters/homura/parts/waist_ribbon.png",
+      "bounds": {
+        "x": 356.625,
+        "y": 405.75,
+        "w": 147.75,
+        "h": 205.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "ear_R",
+      "name": "Right Ear (2.5D Depth)",
+      "nameZh": "右耳（反视差景深）",
+      "group": "head",
+      "zIndex": 9,
+      "pivot": [
+        330.0,
+        282.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/ear_R.png",
+      "bounds": {
+        "x": 316.125,
+        "y": 258.0,
+        "w": 28.125,
+        "h": 48.375
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "ear_L",
+      "name": "Left Ear (2.5D Depth)",
+      "nameZh": "左耳（反视差景深）",
+      "group": "head",
+      "zIndex": 10,
+      "pivot": [
+        534.0,
+        282.0
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/ear_L.png",
+      "bounds": {
+        "x": 520.125,
+        "y": 258.0,
+        "w": 28.125,
+        "h": 48.375
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "face_base",
+      "name": "Earless Porcelain Face",
+      "nameZh": "无耳脸部底模（四阶贝塞尔）",
+      "group": "head",
+      "zIndex": 11,
+      "pivot": [
+        432.0,
+        366.0
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/homura/parts/face_base.png",
+      "bounds": {
+        "x": 323.25,
+        "y": 97.125,
+        "w": 217.5,
+        "h": 280.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "nose",
+      "name": "Nose (+2.5D Parallax)",
+      "nameZh": "鼻尖（高景深视差）",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        432.0,
+        308.0
+      ],
+      "meshCols": 2,
+      "meshRows": 2,
+      "src": "./characters/homura/parts/nose.png",
+      "bounds": {
+        "x": 427.5,
+        "y": 304.5,
+        "w": 8.25,
+        "h": 11.25
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Right Sclera (Mask)",
+      "nameZh": "右眼眼白（蒙版）",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 349.125,
+        "y": 251.25,
+        "w": 55.5,
+        "h": 39.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Left Sclera (Mask)",
+      "nameZh": "左眼眼白（蒙版）",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 459.75,
+        "y": 251.25,
+        "w": 56.25,
+        "h": 39.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Right Amethyst Iris (Jelly)",
+      "nameZh": "右眼紫晶虹膜（果冻物理）",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/homura/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 359.625,
+        "y": 252.375,
+        "w": 39.75,
+        "h": 36.75
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Left Amethyst Iris (Jelly)",
+      "nameZh": "左眼紫晶虹膜（果冻物理）",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/homura/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 465.375,
+        "y": 252.375,
+        "w": 40.125,
+        "h": 36.75
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "Right Sub-Sparkle",
+      "nameZh": "右眼次高光",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 369.75,
+        "y": 272.625,
+        "w": 24.75,
+        "h": 9.75
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "Left Sub-Sparkle",
+      "nameZh": "左眼次高光",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 474.375,
+        "y": 273.75,
+        "w": 25.5,
+        "h": 12.0
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Right Main Highlight",
+      "nameZh": "右眼果冻主高光",
+      "group": "face",
+      "zIndex": 19,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 364.875,
+        "y": 258.75,
+        "w": 10.875,
+        "h": 10.5
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Left Main Highlight",
+      "nameZh": "左眼果冻主高光",
+      "group": "face",
+      "zIndex": 20,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 470.625,
+        "y": 258.375,
+        "w": 14.625,
+        "h": 10.875
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "Right Starry Sparkle",
+      "nameZh": "右眼魔法星芒",
+      "group": "face",
+      "zIndex": 21,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_R_starry.png",
+      "bounds": {
+        "x": 342.75,
+        "y": 229.875,
+        "w": 53.625,
+        "h": 73.875
+      },
+      "visible": true,
+      "opacity": 0.0,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "Left Starry Sparkle",
+      "nameZh": "左眼魔法星芒",
+      "group": "face",
+      "zIndex": 22,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_L_starry.png",
+      "bounds": {
+        "x": 466.125,
+        "y": 230.25,
+        "w": 52.125,
+        "h": 73.5
+      },
+      "visible": true,
+      "opacity": 0.0,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Right Lower Lash",
+      "nameZh": "右眼下睫毛",
+      "group": "face",
+      "zIndex": 23,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/homura/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 354.75,
+        "y": 276.375,
+        "w": 46.875,
+        "h": 14.25
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Left Lower Lash",
+      "nameZh": "左眼下睫毛",
+      "group": "face",
+      "zIndex": 24,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/homura/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 462.75,
+        "y": 276.0,
+        "w": 46.875,
+        "h": 14.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Right Upper Lash",
+      "nameZh": "右眼上睫毛（路径变形）",
+      "group": "face",
+      "zIndex": 25,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 334.5,
+        "y": 246.375,
+        "w": 74.25,
+        "h": 33.375
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Left Upper Lash",
+      "nameZh": "左眼上睫毛（路径变形）",
+      "group": "face",
+      "zIndex": 26,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 455.25,
+        "y": 246.375,
+        "w": 74.625,
+        "h": 33.75
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "Right Double Eyelid",
+      "nameZh": "右眼双眼皮褶皱",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/homura/parts/eye_R_crease.png",
+      "bounds": {
+        "x": 366.0,
+        "y": 241.125,
+        "w": 42.0,
+        "h": 14.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "Left Double Eyelid",
+      "nameZh": "左眼双眼皮褶皱",
+      "group": "face",
+      "zIndex": 28,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/homura/parts/eye_L_crease.png",
+      "bounds": {
+        "x": 456.0,
+        "y": 241.125,
+        "w": 41.25,
+        "h": 15.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Right Closed Smile",
+      "nameZh": "右眼温柔闭眼",
+      "group": "face",
+      "zIndex": 29,
+      "pivot": [
+        379.31,
+        271.38
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 341.25,
+        "y": 257.625,
+        "w": 65.625,
+        "h": 29.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Left Closed Smile",
+      "nameZh": "左眼温柔闭眼",
+      "group": "face",
+      "zIndex": 30,
+      "pivot": [
+        485.44,
+        271.38
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 457.125,
+        "y": 257.625,
+        "w": 65.25,
+        "h": 29.625
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "Mouth Cavity (Mask)",
+      "nameZh": "口腔内壁（蒙版）",
+      "group": "face",
+      "zIndex": 31,
+      "pivot": [
+        432.0,
+        336.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/homura/parts/mouth_cavity.png",
+      "bounds": {
+        "x": 405.75,
+        "y": 322.125,
+        "w": 52.125,
+        "h": 34.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "Mouth Tongue",
+      "nameZh": "舌头（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 32,
+      "pivot": [
+        432.0,
+        336.0
+      ],
+      "meshCols": 6,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/mouth_tongue.png",
+      "bounds": {
+        "x": 409.5,
+        "y": 331.5,
+        "w": 45.0,
+        "h": 24.75
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "Upper Teeth",
+      "nameZh": "上排牙齿（蒙版裁剪）",
+      "group": "face",
+      "zIndex": 33,
+      "pivot": [
+        432.0,
+        336.0
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/homura/parts/mouth_teeth.png",
+      "bounds": {
+        "x": 412.875,
+        "y": 323.25,
+        "w": 38.25,
+        "h": 10.125
+      },
+      "visible": true,
+      "opacity": 1.0,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Open Lip Outline",
+      "nameZh": "张口唇线（A/I/E）",
+      "group": "face",
+      "zIndex": 34,
+      "pivot": [
+        432.0,
+        336.0
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/homura/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 404.625,
+        "y": 321.0,
+        "w": 54.375,
+        "h": 37.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "mouth_pout",
+      "name": "Rounded Pout O/U",
+      "nameZh": "嘟嘴圆唇（O/U 专用）",
+      "group": "face",
+      "zIndex": 35,
+      "pivot": [
+        432.0,
+        336.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/homura/parts/mouth_pout.png",
+      "bounds": {
+        "x": 414.0,
+        "y": 324.375,
+        "w": 32.625,
+        "h": 31.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Closed Calm Lips",
+      "nameZh": "闭口沉静唇线",
+      "group": "face",
+      "zIndex": 36,
+      "pivot": [
+        432.0,
+        336.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/mouth_closed.png",
+      "bounds": {
+        "x": 413.625,
+        "y": 333.375,
+        "w": 37.125,
+        "h": 9.0
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "brow_R",
+      "name": "Right Eyebrow (Path)",
+      "nameZh": "右眉毛（三点曲线）",
+      "group": "face",
+      "zIndex": 37,
+      "pivot": [
+        379.0,
+        229.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/homura/parts/brow_R.png",
+      "bounds": {
+        "x": 337.125,
+        "y": 218.625,
+        "w": 74.25,
+        "h": 16.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "brow_L",
+      "name": "Left Eyebrow (Path)",
+      "nameZh": "左眉毛（三点曲线）",
+      "group": "face",
+      "zIndex": 38,
+      "pivot": [
+        483.0,
+        229.0
+      ],
+      "meshCols": 8,
+      "meshRows": 2,
+      "src": "./characters/homura/parts/brow_L.png",
+      "bounds": {
+        "x": 452.625,
+        "y": 218.625,
+        "w": 74.25,
+        "h": 16.875
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "prop_glasses_red",
+      "name": "Crimson Under-Rim Glasses",
+      "nameZh": "红框下框眼镜",
+      "group": "accessory",
+      "zIndex": 39,
+      "pivot": [
+        432.0,
+        274.0
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/prop_glasses_red.png",
+      "bounds": {
+        "x": 321.75,
+        "y": 254.25,
+        "w": 221.25,
+        "h": 48.0
+      },
+      "visible": false,
+      "opacity": 1.0
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Right Side Hair Lock",
+      "nameZh": "右侧长发（三段摆）",
+      "group": "hair",
+      "zIndex": 40,
+      "pivot": [
+        345.0,
+        130.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/homura/parts/hair_side_R.png",
+      "bounds": {
+        "x": 307.125,
+        "y": 93.375,
+        "w": 78.75,
+        "h": 390.75
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Left Side Hair Lock",
+      "nameZh": "左侧长发（三段摆）",
+      "group": "hair",
+      "zIndex": 41,
+      "pivot": [
+        519.0,
+        130.0
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/homura/parts/hair_side_L.png",
+      "bounds": {
+        "x": 475.5,
+        "y": 93.0,
+        "w": 79.125,
+        "h": 390.75
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Front Bangs & Crown",
+      "nameZh": "前刘海与头顶发冠",
+      "group": "hair",
+      "zIndex": 42,
+      "pivot": [
+        432.0,
+        118.0
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/homura/parts/hair_bangs.png",
+      "bounds": {
+        "x": 289.5,
+        "y": 61.875,
+        "w": 285.0,
+        "h": 271.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "headdress_headband",
+      "name": "Lavender Satin Headband",
+      "nameZh": "淡紫缎面发箍",
+      "group": "accessory",
+      "zIndex": 43,
+      "pivot": [
+        432.0,
+        128.0
+      ],
+      "meshCols": 10,
+      "meshRows": 4,
+      "src": "./characters/homura/parts/headdress_headband.png",
+      "bounds": {
+        "x": 348.375,
+        "y": 100.875,
+        "w": 168.75,
+        "h": 61.125
+      },
+      "visible": true,
+      "opacity": 1.0
+    },
+    {
+      "id": "prop_ribbon_red",
+      "name": "Crimson Satin Ribbon Headband",
+      "nameZh": "红丝带蝴蝶结发箍",
+      "group": "accessory",
+      "zIndex": 44,
+      "pivot": [
+        432.0,
+        128.0
+      ],
+      "meshCols": 10,
+      "meshRows": 8,
+      "src": "./characters/homura/parts/prop_ribbon_red.png",
+      "bounds": {
+        "x": 347.25,
+        "y": 96.75,
+        "w": 301.125,
+        "h": 231.375
+      },
+      "visible": false,
+      "opacity": 1.0
+    },
+    {
+      "id": "prop_pose_shh",
+      "name": "Playful Shh Raised Right Arm",
+      "nameZh": "嘘·指唇抬起右臂动作",
+      "group": "accessory",
+      "zIndex": 45,
+      "pivot": [
+        305.0,
+        465.0
+      ],
+      "meshCols": 12,
+      "meshRows": 14,
+      "src": "./characters/homura/parts/prop_pose_shh.png",
+      "bounds": {
+        "x": 212.625,
+        "y": 324.375,
+        "w": 259.125,
+        "h": 401.25
+      },
+      "visible": false,
+      "opacity": 1.0
+    },
+    {
+      "id": "prop_soul_gem",
+      "name": "Purple Soul Gem",
+      "nameZh": "紫色灵魂宝石",
+      "group": "accessory",
+      "zIndex": 46,
+      "pivot": [
+        162.0,
+        396.0
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/homura/parts/prop_soul_gem.png",
+      "bounds": {
+        "x": 94.5,
+        "y": 267.75,
+        "w": 136.875,
+        "h": 234.0
+      },
+      "visible": false,
+      "opacity": 1.0
+    },
+    {
+      "id": "prop_hand_shield",
+      "name": "Clockwork Time Shield",
+      "nameZh": "时间之盾",
+      "group": "accessory",
+      "zIndex": 47,
+      "pivot": [
+        705.0,
+        818.0
+      ],
+      "meshCols": 8,
+      "meshRows": 8,
+      "src": "./characters/homura/parts/prop_hand_shield.png",
+      "bounds": {
+        "x": 596.25,
+        "y": 661.5,
+        "w": 245.625,
+        "h": 316.875
+      },
+      "visible": false,
+      "opacity": 1.0
+    }
+  ]
+}
